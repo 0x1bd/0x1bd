@@ -7,7 +7,7 @@ Wer einen Smiley Zuviel macht hat am Ende auch nichts mehr zu lachen.
 <!--START_LATEST_PROJECTS-->
 | Project | Description | Stars | Language |
 |--------|-------------|-------|---------|
-| [kvhdz-firmware](https://github.com/0x1bd/kvhdz-firmware) | Custom firmware for the HDZero BoxPro FPV goggles | ⭐ 0 | ![C](https://img.shields.io/badge/C-555555) |
+| [kvhdz-firmware](https://github.com/0x1bd/kvhdz-firmware) | Custom firmware for HDZero FPV goggles | ⭐ 1 | ![C](https://img.shields.io/badge/C-555555) |
 | [zone-patches](https://github.com/0x1bd/zone-patches) | Godot Patches for the The Zone FPV Drone Simulator simulator | ⭐ 1 | ![GDScript](https://img.shields.io/badge/GDScript-355570) |
 | [hdzero-vrx](https://github.com/0x1bd/hdzero-vrx) | A custom VRX for HDZero and Analog intended to run on an SBC. | ⭐ 0 | ![Rust](https://img.shields.io/badge/Rust-dea584) |
 | [BG26a-1.21.1-nf](https://github.com/0x1bd/BG26a-1.21.1-nf) | BG26-a 1.21.1 neoforge modpack. Made with pakmc | ⭐ 0 | ![Unknown](https://img.shields.io/badge/Unknown-8A2BE2) |
