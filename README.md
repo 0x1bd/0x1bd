@@ -7,7 +7,7 @@ Wer einen Smiley Zuviel macht hat am Ende auch nichts mehr zu lachen.
 <!--START_LATEST_PROJECTS-->
 | Project | Description | Stars | Language |
 |--------|-------------|-------|---------|
-| [kvhdz-firmware](https://github.com/0x1bd/kvhdz-firmware) | Custom firmware for HDZero FPV goggles | ⭐ 5 | ![C](https://img.shields.io/badge/C-555555) |
+| [kvhdz-firmware](https://github.com/0x1bd/kvhdz-firmware) | Custom firmware for HDZero FPV goggles | ⭐ 7 | ![C](https://img.shields.io/badge/C-555555) |
 | [zone-patches](https://github.com/0x1bd/zone-patches) | Godot Patches for the The Zone FPV Drone Simulator simulator | ⭐ 1 | ![GDScript](https://img.shields.io/badge/GDScript-355570) |
 | [BG26a-1.21.1-nf](https://github.com/0x1bd/BG26a-1.21.1-nf) | BG26-a 1.21.1 neoforge modpack. Made with pakmc | ⭐ 0 | ![Unknown](https://img.shields.io/badge/Unknown-8A2BE2) |
 | [SimpleSoundboard](https://github.com/0x1bd/SimpleSoundboard) | A simple soundboard mod for the Simple Voice Chat minecraft mod | ⭐ 1 | ![Kotlin](https://img.shields.io/badge/Kotlin-A97BFF) |
